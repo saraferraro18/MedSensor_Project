@@ -21,7 +21,7 @@ MEDSENSOR is a C++ and Qt desktop application for simulating and visualizing phy
 The project uses **C++17**, **qmake**, **Qt Widgets**, and **Qt Charts**. The project archive includes a build configuration for **Qt 6.7.2 Desktop with 64-bit MinGW** on Windows.
 
 1. Install Qt 6 Desktop, Qt Charts, and a C++17 compiler compatible with your Qt kit. On Windows, you can use the 64-bit MinGW Desktop kit.
-2. Open [`PROGETTOPAO/PROGETTOPAO.pro`](PROGETTOPAO/PROGETTOPAO.pro) in Qt Creator.
+2. Open [`PROGETTOPAO.pro`](PROGETTOPAO.pro) in Qt Creator.
 3. Select the Desktop kit and configure a fresh local build directory.
 4. Click **Run** to build the application and open the **Health Monitoring System** window.
 
@@ -37,8 +37,8 @@ The project uses **C++17**, **qmake**, **Qt Widgets**, and **Qt Charts**. The pr
 
 | Path | Responsibility |
 | --- | --- |
-| [`PROGETTOPAO/main.cpp`](PROGETTOPAO/main.cpp) | Initializes Qt and opens the main window. |
-| [`PROGETTOPAO/model/`](PROGETTOPAO/model/) | Defines user profiles, sensors, and readings. `AppDataManager` handles search and JSON persistence, `SensorFactory` creates sensors, and `DemoSimulation` generates samples on a dedicated thread. |
-| [`PROGETTOPAO/view/`](PROGETTOPAO/view/) | Contains the main window, search panels, dialogs, and charts. `GraphGeneratorVisitor` uses the Visitor pattern to build the appropriate chart series for each sensor type. |
+| [`main.cpp`](main.cpp) | Initializes Qt and opens the main window. |
+| [`model/`](model/) | Defines user profiles, sensors, and readings. `AppDataManager` handles search and JSON persistence, `SensorFactory` creates sensors, and `DemoSimulation` generates samples on a dedicated thread. |
+| [`view/`](view/) | Contains the main window, search panels, dialogs, and charts. `GraphGeneratorVisitor` uses the Visitor pattern to build the appropriate chart series for each sensor type. |
 
 The model represents sensor types and their readings through the `Sensor` and `DataPoint` class hierarchies. The JSON file stores profiles in a top-level `users` array, with each profile containing its sensors and recorded readings.
